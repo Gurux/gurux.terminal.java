@@ -125,7 +125,9 @@
           <SubComponents>
             <Component class="javax.swing.JLabel" name="phoneNumberLbl">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Phone Number:"/>
+                <Property name="text" type="java.lang.String" editor="org.netbeans.modules.form.RADConnectionPropertyEditor">
+                  <Connection code="GXMessages.get(&quot;PhoneNumberTxt&quot;)" type="code"/>
+                </Property>
               </Properties>
             </Component>
             <Component class="javax.swing.JTextField" name="phoneNumberTB">
@@ -167,7 +169,9 @@
           <SubComponents>
             <Component class="javax.swing.JLabel" name="pinCodeLbl">
               <Properties>
-                <Property name="text" type="java.lang.String" value="PIN Code:"/>
+                <Property name="text" type="java.lang.String" editor="org.netbeans.modules.form.RADConnectionPropertyEditor">
+                  <Connection code="GXMessages.get(&quot;PinCodeTxt&quot;)" type="code"/>
+                </Property>
               </Properties>
             </Component>
             <Component class="javax.swing.JTextField" name="pinCodeTB">
@@ -209,7 +213,9 @@
           <SubComponents>
             <Component class="javax.swing.JLabel" name="portLbl1">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Port:"/>
+                <Property name="text" type="java.lang.String" editor="org.netbeans.modules.form.RADConnectionPropertyEditor">
+                  <Connection code="GXMessages.get(&quot;PortTxt&quot;)" type="code"/>
+                </Property>
               </Properties>
             </Component>
             <Component class="javax.swing.JComboBox" name="portCB">
@@ -261,7 +267,9 @@
           <SubComponents>
             <Component class="javax.swing.JLabel" name="baudRateLbl">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Baud Rate:"/>
+                <Property name="text" type="java.lang.String" editor="org.netbeans.modules.form.RADConnectionPropertyEditor">
+                  <Connection code="GXMessages.get(&quot;BaudRateTxt&quot;)" type="code"/>
+                </Property>
               </Properties>
             </Component>
             <Component class="javax.swing.JComboBox" name="baudRate">
@@ -313,7 +321,9 @@
           <SubComponents>
             <Component class="javax.swing.JLabel" name="dataBitsLbl">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Data Bits:"/>
+                <Property name="text" type="java.lang.String" editor="org.netbeans.modules.form.RADConnectionPropertyEditor">
+                  <Connection code="GXMessages.get(&quot;DataBitsTxt&quot;)" type="code"/>
+                </Property>
               </Properties>
             </Component>
             <Component class="javax.swing.JComboBox" name="dataBits">
@@ -365,7 +375,9 @@
           <SubComponents>
             <Component class="javax.swing.JLabel" name="parityLbl">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Parity:"/>
+                <Property name="text" type="java.lang.String" editor="org.netbeans.modules.form.RADConnectionPropertyEditor">
+                  <Connection code="GXMessages.get(&quot;ParityTxt&quot;)" type="code"/>
+                </Property>
               </Properties>
             </Component>
             <Component class="javax.swing.JComboBox" name="parity">
@@ -412,7 +424,9 @@
           <SubComponents>
             <Component class="javax.swing.JLabel" name="stopBitsLbl">
               <Properties>
-                <Property name="text" type="java.lang.String" value="Stop Bits:"/>
+                <Property name="text" type="java.lang.String" editor="org.netbeans.modules.form.RADConnectionPropertyEditor">
+                  <Connection code="GXMessages.get(&quot;StopBitsTxt&quot;)" type="code"/>
+                </Property>
               </Properties>
             </Component>
             <Component class="javax.swing.JComboBox" name="stopBits">
@@ -433,7 +447,9 @@
     </Container>
     <Component class="javax.swing.JButton" name="okBtn">
       <Properties>
-        <Property name="text" type="java.lang.String" value="OK"/>
+        <Property name="text" type="java.lang.String" editor="org.netbeans.modules.form.RADConnectionPropertyEditor">
+                  <Connection code="GXMessages.get(&quot;OK&quot;)" type="code"/>
+                </Property>
       </Properties>
       <Events>
         <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="okBtnActionPerformed"/>
@@ -441,7 +457,9 @@
     </Component>
     <Component class="javax.swing.JButton" name="cancelBtn">
       <Properties>
-        <Property name="text" type="java.lang.String" value="Cancel"/>
+        <Property name="text" type="java.lang.String" editor="org.netbeans.modules.form.RADConnectionPropertyEditor">
+                  <Connection code="GXMessages.get(&quot;Cancel&quot;)" type="code"/>
+                </Property>
       </Properties>
       <Events>
         <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="cancelBtnActionPerformed"/>

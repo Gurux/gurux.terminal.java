@@ -2,7 +2,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.gurux</groupId>
   <artifactId>gurux.terminal</artifactId>
-  <version>1.0.29-SNAPSHOT</version>
+  <version>2.0.1-SNAPSHOT</version>
   <packaging>jar</packaging>
   <name>gurux.terminal.java</name>
   <url>http://www.gurux.fi</url>
@@ -27,8 +27,7 @@
   </developers>
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <maven.compiler.source>8</maven.compiler.source>
-    <maven.compiler.target>1.8</maven.compiler.target>
+    <maven.compiler.release>8</maven.compiler.release>
   </properties>
   <scm>
     <connection>scm:git:https://github.com/gurux/gurux.terminal.java.git</connection>
@@ -37,7 +36,29 @@
     <tag>HEAD</tag>
   </scm>
   <build>
+    <resources>
+      <resource>
+        <directory>src/main/resources</directory>
+        <excludes>
+          <exclude>**/gurux.serial.java.dll</exclude>
+          <exclude>**/libgurux.serial.java.so</exclude>
+        </excludes>
+      </resource>
+      <resource>
+        <directory>..</directory>
+        <targetPath>META-INF</targetPath>
+        <includes>
+          <include>LICENSE</include>
+          <include>LICENSES/**</include>
+        </includes>
+      </resource>
+    </resources>
     <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.13.0</version>
+      </plugin>
       <!-- Generate javadoc. -->
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
@@ -119,13 +140,18 @@
     <dependency>
       <groupId>org.gurux</groupId>
       <artifactId>gurux.common</artifactId>
-      <version>1.0.19</version>
+      <version>2.0.4</version>
     </dependency>
     <dependency>
       <groupId>junit</groupId>
       <artifactId>junit</artifactId>
-      <version>4.13.1</version>
+      <version>4.13.2</version>
       <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.gurux</groupId>
+      <artifactId>gurux.serial</artifactId>
+      <version>2.0.1-SNAPSHOT</version>
     </dependency>
   </dependencies>
   <licenses>
