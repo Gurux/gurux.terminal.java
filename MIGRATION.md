@@ -1,9 +1,7 @@
 ## Asynchronous lifecycle and writer changes (2026-12-13)
 
-Maven resolves org.gurux:gurux.common:2.0.4 from Maven Central. Install
-gurux.serial.java/development 2.0.1-SNAPSHOT locally before building this
-project and its examples. GXTerminal
-uses GXSerial for port settings, native I/O and the receive thread. Maven includes
+Maven resolves org.gurux:gurux.common:2.0.4 and org.gurux:gurux.serial:2.0.1
+from Maven Central. GXTerminal uses GXSerial for port settings, native I/O and the receive thread. Maven includes
 org.gurux:gurux.serial transitively. For manual classpaths, include its JAR
 alongside Common. The native libraries are packaged in the Serial JAR.
 
